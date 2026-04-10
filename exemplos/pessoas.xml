@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pessoas xmlns="http://exemplo.com/pessoas">
+  <pessoa>
+    <id>1</id>
+    <nome>João Silva</nome>
+    <email>joao@exemplo.com</email>
+    <idade>30</idade>
+    <endereço>
+      <rua>Rua das Flores</rua>
+      <numero>123</numero>
+      <cidade>São Paulo</cidade>
+      <estado>SP</estado>
+      <cep>01234-567</cep>
+    </endereço>
+  </pessoa>
+  <pessoa>
+    <id>2</id>
+    <nome>Maria Santos</nome>
+    <email>maria@exemplo.com</email>
+    <idade>28</idade>
+    <endereço>
+      <rua>Avenida Paulista</rua>
+      <numero>1000</numero>
+      <cidade>São Paulo</cidade>
+      <estado>SP</estado>
+      <cep>01310-100</cep>
+    </endereço>
+  </pessoa>
+  <pessoa>
+    <id>3</id>
+    <nome>Pedro Oliveira</nome>
+    <email>pedro@exemplo.com</email>
+  </pessoa>
+</pessoas>
+

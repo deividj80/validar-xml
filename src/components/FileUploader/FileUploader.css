@@ -1,0 +1,65 @@
+/**
+ * FileUploader — Dark Mode
+ */
+
+.file-uploader {
+  border: 2px dashed var(--border-light);
+  border-radius: var(--radius-md);
+  padding: 36px 20px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  background: var(--bg-elevated);
+  min-height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.file-uploader:hover:not(.disabled) {
+  border-color: var(--accent);
+  background: var(--accent-light);
+}
+
+.file-uploader.dragging {
+  border-color: var(--accent);
+  background: var(--accent-light);
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2);
+}
+
+.file-uploader.disabled {
+  cursor: not-allowed;
+  opacity: 0.4;
+  background: var(--bg-surface);
+  border-color: var(--border);
+}
+
+.upload-content {
+  pointer-events: none;
+}
+
+.upload-icon {
+  width: 44px;
+  height: 44px;
+  color: var(--accent);
+  margin-bottom: 14px;
+}
+
+.file-uploader h3 {
+  margin: 10px 0 6px;
+  color: var(--text-primary);
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.file-uploader p {
+  margin: 4px 0;
+  color: var(--text-secondary);
+  font-size: 13px;
+}
+
+.file-uploader .file-hint {
+  color: var(--text-muted);
+  font-size: 11px;
+  margin-top: 8px;
+}

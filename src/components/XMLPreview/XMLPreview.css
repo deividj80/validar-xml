@@ -1,0 +1,130 @@
+/**
+ * Estilos para XMLPreview
+ */
+
+.xml-preview {
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background-color: #1e1e2e;
+  color: #cdd6f4;
+  font-family: 'Cascadia Code', 'Fira Code', 'Consolas', monospace;
+  font-size: 13px;
+  overflow: auto;
+  margin: 10px 0;
+  min-height: 120px;
+}
+
+.xml-preview.empty,
+.xml-preview.loading {
+  padding: 30px;
+  text-align: center;
+  color: #888;
+  background: #f9f9f9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: inherit;
+}
+
+.xml-preview.error-state {
+  padding: 20px;
+  color: #f38ba8;
+  background: #2a1f25;
+  font-family: inherit;
+}
+
+/* Toolbar */
+.tree-toolbar {
+  padding: 6px 12px;
+  border-bottom: 1px solid #313244;
+  background: #181825;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.tree-hint {
+  font-size: 11px;
+  color: #6c7086;
+  font-family: system-ui, sans-serif;
+  font-style: italic;
+}
+
+/* Árvore */
+.tree-view {
+  padding: 8px 0;
+  overflow: auto;
+  max-height: 480px;
+}
+
+.tree-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.tree-row {
+  display: flex;
+  align-items: baseline;
+  padding: 3px 12px 3px 8px;
+  line-height: 1.6;
+  cursor: default;
+  white-space: nowrap;
+  flex-wrap: nowrap;
+  min-width: max-content;
+}
+
+.tree-row.has-children {
+  cursor: pointer;
+}
+
+.tree-row.has-children:hover {
+  background-color: rgba(137, 180, 250, 0.08);
+  border-radius: 4px;
+}
+
+.tree-row.closing-tag {
+  opacity: 0.6;
+}
+
+/* Carets */
+.tree-caret {
+  display: inline-block;
+  width: 16px;
+  font-size: 10px;
+  color: #6c7086;
+  user-select: none;
+  flex-shrink: 0;
+  text-align: center;
+}
+
+/* XML colors */
+.tag-open {
+  color: #89b4fa;
+}
+
+.tag-name {
+  color: #89dceb;
+  font-weight: 600;
+}
+
+.tag-close {
+  color: #89b4fa;
+  opacity: 0.7;
+}
+
+.tag-attr {
+  font-size: 12px;
+}
+
+.attr-name {
+  color: #a6e3a1;
+}
+
+.attr-value {
+  color: #f9e2af;
+}
+
+.tag-value {
+  color: #cba6f7;
+  padding: 0 4px;
+}

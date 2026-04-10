@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           targetNamespace="http://exemplo.com/pessoas"
+           xmlns:tns="http://exemplo.com/pessoas"
+           elementFormDefault="qualified">
+
+  <xs:element name="pessoas" type="tns:PessoasType"/>
+
+  <xs:complexType name="PessoasType">
+    <xs:sequence>
+      <xs:element name="pessoa" type="tns:PessoaType" minOccurs="1" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="PessoaType">
+    <xs:sequence>
+      <xs:element name="id" type="xs:integer"/>
+      <xs:element name="nome" type="xs:string"/>
+      <xs:element name="email" type="xs:string"/>
+      <xs:element name="idade" type="xs:integer" minOccurs="0"/>
+      <xs:element name="endereço" type="tns:EnderecoType" minOccurs="0"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="EnderecoType">
+    <xs:sequence>
+      <xs:element name="rua" type="xs:string"/>
+      <xs:element name="numero" type="xs:integer"/>
+      <xs:element name="cidade" type="xs:string"/>
+      <xs:element name="estado" type="xs:string"/>
+      <xs:element name="cep" type="xs:string"/>
+    </xs:sequence>
+  </xs:complexType>
+
+</xs:schema>
+

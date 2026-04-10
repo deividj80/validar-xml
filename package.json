@@ -1,0 +1,42 @@
+{
+  "name": "validador-xml",
+  "version": "1.0.0",
+  "description": "Validador e Gerador de XML baseado em esquemas XSD",
+  "main": "index.html",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "lint": "echo 'Linting not configured'",
+    "test": "echo 'Testing not configured'"
+  },
+  "keywords": [
+    "XML",
+    "XSD",
+    "Validator",
+    "Generator",
+    "React"
+  ],
+  "author": "Your Name",
+  "license": "ISC",
+  "dependencies": {
+    "@monaco-editor/react": "^4.7.0",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.1",
+    "axios": "^1.15.0",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5",
+    "react-hot-toast": "^2.6.0",
+    "react-router-dom": "^7.14.0",
+    "typescript": "^6.0.2",
+    "vite": "^8.0.8",
+    "vite-plugin-node-polyfills": "^0.26.0",
+    "xml2js": "^0.6.2",
+    "zustand": "^5.0.12"
+  },
+  "devDependencies": {
+    "@types/xml2js": "^0.4.14"
+  }
+}

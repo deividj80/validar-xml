@@ -1,0 +1,21 @@
+/**
+ * Estilos para XMLEditor
+ */
+
+.xml-editor {
+  border: 1px solid #3c3c3c;
+  border-radius: 6px;
+  overflow: hidden;
+  background-color: #1e1e1e;
+  margin: 6px 0;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.xml-editor .monaco-editor {
+  font-family: 'Monaco', 'Menlo', 'Ubuntu Mono', 'Courier New', monospace;
+  font-size: 13px;
+}
+
